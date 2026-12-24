@@ -1,6 +1,6 @@
 # [Wolox](https://wolox.co) Tech Guides and Standards
 
-At [Wolox](https://wolox.co), we are a big team of passionate developers that love building apps with cutting-edge technologies and the best standards and practices to insurance code quality and maintenance. In this repository, you will find the code standards we chose for those main frameworks, languages, and technologies we use. You will also find some other information such as useful documentation, scripts we usually need and our posts for our [engineering blog](http://eng.wolox.co)
+At Wolox, we are a big team of passionate developers that love building apps with cutting-edge technologies and the best standards and practices to insurance code quality and maintenance. In this repository, you will find the code standards we chose for those main frameworks, languages, and technologies we use. You will also find some other information such as useful documentation, scripts we usually need and our posts for our engineering blog.
 
 ## Repository Structure
 
@@ -9,7 +9,7 @@ Under every technology folder mentioned [below](#technologies-index), you will f
 - **Kickoff Guides**: Step by step guide to make a kickoff to start building an app.
 - **Open Source**: A list of the open source libraries developed at Wolox.
 - **Useful Documentation**: Good practices, talks, useful guides and highlights.
-- **Posts**: Posts written for the [Wolox Engineering Blog](http://eng.wolox.co) for the given technology.
+- **Posts**: Posts written for the Wolox Engineering Blog for the given technology.
 
 If you need to add a new technology, follow the [Tech Kickoff Guide](./templates/docs/tech_kickoff.md).
 
@@ -66,9 +66,7 @@ If you need to add a new technology, follow the [Tech Kickoff Guide](./templates
 
 ## About
 
-This repository is maintained by everyone at  [Wolox](https://wolox.co).
-
-![Wolox](https://raw.githubusercontent.com/Wolox/press-kit/master/logos/logo_banner.png)
+This repository was maintained by everyone at Wolox.
 
 ## License
 
